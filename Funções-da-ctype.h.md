@@ -1,1 +1,1 @@
-- [`ft_isalpha(int c)`](#)
+# ft_isalpha
