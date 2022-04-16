@@ -1,7 +1,7 @@
 <h1 id="isalpha">ft_isalpha</h1>
 
 ```c
-int	ft_isalpha(int c)
+int	ft_isalpha(int c);
 ```
 
 - Resumo: Verifica se o `int c` passado é um caractere alfabético de acordo com a tabela ascii.
