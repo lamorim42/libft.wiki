@@ -50,7 +50,7 @@ Na parte 2, temos:
 
 <hr>
 
-<h3 id="isalpha">ft_isalpha</h3>
+<h3>ft_isalpha</h3>
 <p>Verifica se o argumento passado é um caractere alfabético. Retorna 1 se não for alfabético ou 0 se for.</p>
 
 ```c
