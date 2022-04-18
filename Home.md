@@ -1,6 +1,5 @@
-# Documentação da libft
 
-Essa é uma documentação detalhada sobre a libft, explicando todo o código e a ideia geral de cada função.
+📖 Essa é uma documentação detalhada sobre a libft, explicando todo o código e a ideia geral de cada função.
 
 # Índice
 
